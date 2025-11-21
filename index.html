@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <title>TO-DO-LIST</title>
+</head>
+<body>
+  <div class="container" data-aos="fade-up" data-aos-duration="1500">
+    <nav>
+      <a href="#" id="dark-mod"><i id="ico" class="fa-solid fa-moon"></i></a>
+      <a href="#" id="lang"><i class="fa-solid fa-globe"></i></a>
+    </nav>
+    
+    <div class="Home">
+      <div class="txt">
+        <h1><i class="fa-solid fa-list-check"></i> To Do List <span>Pro</span></h1>
+        <p>Keep your goals clear and your progress steady</p>
+      </div>
+
+      <div class="dash">
+        <div class="items">
+          <h3>Tasks</h3>
+          <p id="numtasks">0</p>
+        </div>
+        <div class="items">
+          <h3>Completed</h3>
+          <p id="numcompleted">0</p>
+        </div>
+        <div class="items">
+          <h3>Pending</h3>
+          <p id="numpending">0</p>
+        </div>
+      </div>
+
+      <div class="data">
+        <input id="task" type="text" placeholder="Add your new task">
+        <button id="addButton"><i class="fa-solid fa-plus"></i></button>
+      </div>
+
+      <div class="tasks" id="taskList">
+        <ul>
+          
+        </ul>
+      </div>
+    </div>
+  </div>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="main.js"></script>
+</body>
+</html>
